@@ -1,0 +1,1 @@
+<img width="494" alt="image" src="https://github.com/rhythmxqq/GoodEating/assets/96514857/766ff3d4-79fe-49f6-b9f7-39ca467e6fa8">
